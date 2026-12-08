@@ -7,7 +7,7 @@ Feature: API testing of a Fake API
     Then The product's information should be returned
 
   Scenario: Changing the title of a product works
-    Given A product id
+    Given A product id and a new product title
     When The title of the product is updated
     Then A successful response after the update should be returned
 
