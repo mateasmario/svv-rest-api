@@ -7,12 +7,12 @@ Feature: API testing of a Fake API
     Then The product's information should be returned
 
   Scenario: Changing the title of a product works
-    Given A product with a certain id exists
+    Given A product id
     When The title of the product is updated
     Then A successful response after the update should be returned
 
   Scenario: A product can be created
-    Given A product with a certain id does not exist (get the entire list and assert that its size is less than your id)
+    Given Information about a product
     When The product is created
     Then A successful response after the creation should be returned
 
