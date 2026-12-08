@@ -1,5 +1,5 @@
 Feature: API testing of a Fake API
-  Documentation URL: https://fakestoreapi.com/products
+  Documentation URL: https://fakestoreapi.com/
 
   Scenario: A product with a specific id can be retrieved
     Given A product id
